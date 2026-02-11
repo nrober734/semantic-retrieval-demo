@@ -30,7 +30,7 @@ from ragatouille import RAGPretrainedModel
 # ── Configuration ─────────────────────────────────────────────
 
 WEAVIATE_HOST = os.environ.get("WEAVIATE_HOST", "localhost")
-WEAVIATE_HTTP_PORT = int(os.environ.get("WEAVIATE_HTTP_PORT", "9090"))
+WEAVIATE_HTTP_PORT = int(os.environ.get("WEAVIATE_HTTP_PORT", "8080"))
 WEAVIATE_GRPC_PORT = int(os.environ.get("WEAVIATE_GRPC_PORT", "50051"))
 COLLECTION_NAME = "Document"
 ENCODER_MODEL = "all-MiniLM-L6-v2"

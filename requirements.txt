@@ -3,3 +3,4 @@ pandas
 numpy
 sentence-transformers
 ragatouille
+transformers==4.36.0
